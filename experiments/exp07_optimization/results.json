@@ -1,0 +1,21 @@
+{
+  "before": {
+    "config": "200 trees, max_depth=14, 128px features",
+    "val_accuracy": 0.9716981132075472,
+    "val_f1_defective": 0.9774436090225563,
+    "inference_ms_per_image": 0.0864,
+    "model_size_kb": 931.7,
+    "feature_dim": 1782
+  },
+  "after": {
+    "config": "60 trees, max_depth=8, 64px features",
+    "val_accuracy": 0.9528301886792453,
+    "val_f1_defective": 0.9618320610687023,
+    "inference_ms_per_image": 0.0295,
+    "model_size_kb": 208.1,
+    "feature_dim": 342
+  },
+  "speedup_factor": 2.93,
+  "size_reduction_factor": 4.48,
+  "accuracy_delta": -0.0189
+}

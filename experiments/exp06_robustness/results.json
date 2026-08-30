@@ -1,0 +1,44 @@
+{
+  "Normal": {
+    "f1": 1.0,
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "f1_degradation_vs_normal": 0.0
+  },
+  "Dark": {
+    "f1": 0.8202,
+    "false_accepts": 2,
+    "false_rejects": 30,
+    "f1_degradation_vs_normal": 0.1798
+  },
+  "Bright": {
+    "f1": 0.7937,
+    "false_accepts": 0,
+    "false_rejects": 39,
+    "f1_degradation_vs_normal": 0.2063
+  },
+  "Blur": {
+    "f1": 0.7979,
+    "false_accepts": 0,
+    "false_rejects": 38,
+    "f1_degradation_vs_normal": 0.2021
+  },
+  "Noise": {
+    "f1": 0.7937,
+    "false_accepts": 0,
+    "false_rejects": 39,
+    "f1_degradation_vs_normal": 0.2063
+  },
+  "Rotation": {
+    "f1": 0.9487,
+    "false_accepts": 1,
+    "false_rejects": 7,
+    "f1_degradation_vs_normal": 0.0513
+  },
+  "Scale": {
+    "f1": 0.9796,
+    "false_accepts": 3,
+    "false_rejects": 0,
+    "f1_degradation_vs_normal": 0.0204
+  }
+}

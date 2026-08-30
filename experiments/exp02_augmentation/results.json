@@ -1,0 +1,12 @@
+{
+  "without_augmentation": {
+    "train_size": 500,
+    "val_accuracy": 0.9716981132075472,
+    "val_f1_defective": 0.9774436090225563
+  },
+  "with_augmentation_x3": {
+    "train_size": 1500,
+    "val_accuracy": 0.9528301886792453,
+    "val_f1_defective": 0.9618320610687023
+  }
+}

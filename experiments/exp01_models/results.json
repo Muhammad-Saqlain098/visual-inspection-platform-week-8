@@ -1,0 +1,21 @@
+{
+  "RandomForest": {
+    "val_accuracy": 0.9716981132075472,
+    "val_f1_defective": 0.9774436090225563,
+    "train_seconds": 1.7,
+    "inference_ms_per_image": 0.097
+  },
+  "SVM (RBF)": {
+    "val_accuracy": 0.6886792452830188,
+    "val_f1_defective": 0.8023952095808383,
+    "train_seconds": 0.67,
+    "inference_ms_per_image": 0.338
+  },
+  "LogisticRegression": {
+    "val_accuracy": 0.9339622641509434,
+    "val_f1_defective": 0.9457364341085271,
+    "train_seconds": 0.37,
+    "inference_ms_per_image": 0.005
+  },
+  "conclusion": "Selected RandomForest as production baseline (highest val F1 on the defective class, the priority metric for this application)."
+}
