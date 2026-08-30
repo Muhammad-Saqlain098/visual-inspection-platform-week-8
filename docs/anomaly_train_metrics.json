@@ -1,0 +1,10 @@
+{
+  "n_train_normal": 182,
+  "n_components": 30,
+  "explained_variance_ratio_sum": 0.32594841718673706,
+  "train_error_mean": 6.421445505111478e-06,
+  "train_error_std": 4.377911579922511e-07,
+  "provisional_train_threshold_3sigma": 7.734818979088232e-06,
+  "calibrated_threshold_on_val": 1.1443965228575886e-05,
+  "val_f1_at_calibrated_threshold": 1.0
+}

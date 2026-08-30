@@ -1,0 +1,78 @@
+{
+  "note": "Precision here is reported at a single confidence operating point (not integrated over full PR curve), matching this project's real-time single-pass deployment mode.",
+  "per_iou_threshold": {
+    "0.5": {
+      "precision": 0.5,
+      "recall": 0.29333333333333333,
+      "tp": 22,
+      "fp": 22,
+      "fn": 53
+    },
+    "0.55": {
+      "precision": 0.4772727272727273,
+      "recall": 0.28,
+      "tp": 21,
+      "fp": 23,
+      "fn": 54
+    },
+    "0.6": {
+      "precision": 0.4090909090909091,
+      "recall": 0.24,
+      "tp": 18,
+      "fp": 26,
+      "fn": 57
+    },
+    "0.65": {
+      "precision": 0.4090909090909091,
+      "recall": 0.24,
+      "tp": 18,
+      "fp": 26,
+      "fn": 57
+    },
+    "0.7": {
+      "precision": 0.36363636363636365,
+      "recall": 0.21333333333333335,
+      "tp": 16,
+      "fp": 28,
+      "fn": 59
+    },
+    "0.75": {
+      "precision": 0.29545454545454547,
+      "recall": 0.17333333333333334,
+      "tp": 13,
+      "fp": 31,
+      "fn": 62
+    },
+    "0.8": {
+      "precision": 0.29545454545454547,
+      "recall": 0.17333333333333334,
+      "tp": 13,
+      "fp": 31,
+      "fn": 62
+    },
+    "0.85": {
+      "precision": 0.1590909090909091,
+      "recall": 0.09333333333333334,
+      "tp": 7,
+      "fp": 37,
+      "fn": 68
+    },
+    "0.9": {
+      "precision": 0.045454545454545456,
+      "recall": 0.02666666666666667,
+      "tp": 2,
+      "fp": 42,
+      "fn": 73
+    },
+    "0.95": {
+      "precision": 0.022727272727272728,
+      "recall": 0.013333333333333334,
+      "tp": 1,
+      "fp": 43,
+      "fn": 74
+    }
+  },
+  "mAP50_precision_proxy": 0.5,
+  "mAP50_95_precision_proxy": 0.29772727272727273,
+  "recall_at_iou50": 0.29333333333333333
+}

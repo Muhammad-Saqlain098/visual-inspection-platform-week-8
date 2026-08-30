@@ -1,0 +1,136 @@
+{
+  "test_size": 114,
+  "binary": {
+    "accuracy": 1.0,
+    "weighted_precision": 1.0,
+    "weighted_recall": 1.0,
+    "weighted_f1": 1.0,
+    "defective_recall": 1.0,
+    "confusion_matrix": [
+      [
+        39,
+        0
+      ],
+      [
+        0,
+        75
+      ]
+    ],
+    "labels": [
+      "normal",
+      "defective"
+    ]
+  },
+  "multiclass": {
+    "accuracy": 0.7017543859649122,
+    "per_class_report": {
+      "contamination": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 15.0
+      },
+      "crack": {
+        "precision": 0.42857142857142855,
+        "recall": 0.2,
+        "f1-score": 0.2727272727272727,
+        "support": 15.0
+      },
+      "dent": {
+        "precision": 0.9,
+        "recall": 0.6,
+        "f1-score": 0.72,
+        "support": 15.0
+      },
+      "normal": {
+        "precision": 0.6610169491525424,
+        "recall": 1.0,
+        "f1-score": 0.7959183673469388,
+        "support": 39.0
+      },
+      "pit": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 15.0
+      },
+      "scratch": {
+        "precision": 0.8,
+        "recall": 0.5333333333333333,
+        "f1-score": 0.64,
+        "support": 15.0
+      },
+      "accuracy": 0.7017543859649122,
+      "macro avg": {
+        "precision": 0.7045147296206619,
+        "recall": 0.6222222222222221,
+        "f1-score": 0.6401386700004211,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.6953573021536893,
+        "recall": 0.7017543859649122,
+        "f1-score": 0.6729343957575827,
+        "support": 114.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        9,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        9,
+        3,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        39,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        4,
+        6,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        4,
+        1,
+        8
+      ]
+    ],
+    "labels": [
+      "contamination",
+      "crack",
+      "dent",
+      "normal",
+      "pit",
+      "scratch"
+    ]
+  }
+}

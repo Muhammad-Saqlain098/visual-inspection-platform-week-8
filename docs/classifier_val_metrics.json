@@ -1,0 +1,14 @@
+{
+  "binary": {
+    "accuracy": 0.9528301886792453,
+    "weighted_f1": 0.9531635913603361,
+    "defective_recall": 0.9402985074626866
+  },
+  "multiclass": {
+    "accuracy": 0.7169811320754716,
+    "weighted_f1": 0.6821154038135171
+  },
+  "train_size": 1500,
+  "val_size": 106,
+  "trained_seconds": 30.2
+}

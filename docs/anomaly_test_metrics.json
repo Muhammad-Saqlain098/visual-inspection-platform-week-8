@@ -1,0 +1,48 @@
+{
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "confusion_matrix_normal_vs_anomalous": [
+    [
+      39,
+      0
+    ],
+    [
+      0,
+      75
+    ]
+  ],
+  "per_class_flag_rate": {
+    "contamination": {
+      "total": 15,
+      "flagged_anomalous": 15,
+      "rate": 1.0
+    },
+    "crack": {
+      "total": 15,
+      "flagged_anomalous": 15,
+      "rate": 1.0
+    },
+    "dent": {
+      "total": 15,
+      "flagged_anomalous": 15,
+      "rate": 1.0
+    },
+    "normal": {
+      "total": 39,
+      "flagged_anomalous": 0,
+      "rate": 0.0
+    },
+    "pit": {
+      "total": 15,
+      "flagged_anomalous": 15,
+      "rate": 1.0
+    },
+    "scratch": {
+      "total": 15,
+      "flagged_anomalous": 15,
+      "rate": 1.0
+    }
+  }
+}
