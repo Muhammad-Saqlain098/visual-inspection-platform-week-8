@@ -1,0 +1,1 @@
+# visual-inspection-platform-week-8
