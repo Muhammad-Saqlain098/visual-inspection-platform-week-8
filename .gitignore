@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+.env
+.DS_Store
+data/raw/
+data/train/
+data/val/
+data/test/
+data/processed/
+evidence/
+*.joblib
+.venv/
+venv/
