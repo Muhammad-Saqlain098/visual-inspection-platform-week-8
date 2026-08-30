@@ -1,0 +1,19 @@
+{
+  "n_images": 114,
+  "avg_latency_ms": 15.2,
+  "p95_latency_ms": 42.82,
+  "max_latency_ms": 48.51,
+  "throughput_images_per_second": 65.8,
+  "stage_breakdown_ms": {
+    "quality_validation": 0.605,
+    "preprocessing": 1.701,
+    "detection": 10.85,
+    "anomaly_analysis": 11.531,
+    "decision": 0.015,
+    "evidence": 0.001
+  },
+  "stage_breakdown_note": "Each stage's ms figure is averaged only over the images that reached that stage (INVALID images skip detection/anomaly entirely, so they are excluded from those stage averages) -- this is why the stage sum exceeds avg_latency_ms, which is averaged over ALL images including fast INVALID ones.",
+  "bottleneck_stage": "anomaly_analysis",
+  "target_ms_per_product_at_60_per_min": 1000.0,
+  "meets_60_per_minute_target": true
+}

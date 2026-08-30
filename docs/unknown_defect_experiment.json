@@ -1,0 +1,7 @@
+{
+  "held_out_class": "crack",
+  "n_test_images": 15,
+  "supervised_classifier_catch_rate": 0.9333333333333333,
+  "anomaly_detector_catch_rate": 1.0,
+  "conclusion": "The anomaly detector, which never sees defect labels of any kind, generalizes to a defect category it was never tuned against because it only models 'normal', so anything sufficiently different scores high. The supervised classifier can only fall back on visual similarity to defect classes it WAS trained on (e.g. crack's dark thin-line appearance overlapping with 'scratch') to catch cracks at all -- it has no formal 'crack' concept."
+}
